@@ -20,6 +20,7 @@
 	"ui": {
 		"header": {
 			"result": "Resultat",
+			"stats": "Statistiken",
 			"changeColorScheme": "Faarfscheema wiesselen",
 			"changeLanguage": "Sprooch wiesselen"
 		},
@@ -30,7 +31,7 @@
 		"result": {
 			"ignored": "Ignoréiert",
 			"broken": "Futti",
-			"errorMessage": "Et ass eppes schif gaangen"
+			"errorMessage": "Et ass eppes schifgaangen"
 		},
 		"review": {
 			"select": "E Link eraussichen"
